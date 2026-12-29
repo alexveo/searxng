@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# internal documentation and plans
+/docs/
+
+# local-only tests and review state
+/.local-tests/
+/.impeccable/
+
+# backup copies
+*.backup-*/
